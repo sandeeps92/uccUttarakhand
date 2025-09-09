@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UCC Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="admin-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <!-- Header -->
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <span class="logo-u">U</span>
+                        <span class="logo-c">C</span>
+                    </div>
+                    <div class="logo-text">
+                        <h2>Logo</h2>
+                        <p>full Logo</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Menu -->
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item active">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-pencil-alt"></i>
+                            <span>Drafts</span>
+                            <span class="badge">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-file-alt"></i>
+                            <span>Services</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Certificates</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-question-circle"></i>
+                            <span>Clarifications</span>
+                            <span class="badge">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-edit"></i>
+                            <span>Update Details</span>
+                            <span class="badge">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-gavel"></i>
+                            <span>Appeals</span>
+                            <span class="badge">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-microphone"></i>
+                            <span>Hearings</span>
+                            <span class="badge">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-bell"></i>
+                            <span>Issued Notices</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-bell"></i>
+                            <span>Notifications</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Font Size Controls -->
+            <div class="font-controls">
+                <button class="font-btn" data-size="small">A-</button>
+                <button class="font-btn active" data-size="medium">A</button>
+                <button class="font-btn" data-size="large">A+</button>
+            </div>
+
+            <!-- User Profile -->
+            <div class="user-profile-wrapper">
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <div class="user-name">
+                            <span>Sandeep Sharma</span>
+                            <i class="fas fa-check-circle verified"></i>
+                        </div>
+                        <div class="user-id">UCC-250805-00058</div>
+                    </div>
+                    <i class="fas fa-chevron-right"></i>
+                </div>
+                <!-- Dropdown -->
+                <!-- <div class="dropdown-logout">
+                    <button id="logoutBtn">Logout</button>
+                </div> -->
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Services Section -->
+            <section class="services-section">
+                <div class="section-header">
+                    <h1>Services</h1>
+                    <a href="#" class="view-all">View All Services <i class="fas fa-chevron-right"></i></a>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Registration of Marriage/Acknowledgement of Registered Marriage</h3>
+                        <p>Select the required service under Registration of Marriage/Acknowledgement of Registered
+                            Marriage.</p>
+                        <button class="apply-btn">Apply Here <i class="fas fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-heart-broken"></i>
+                        </div>
+                        <h3>Registration of Divorce/Nullity of Marriage</h3>
+                        <p>Official recognition of Court's Decree.</p>
+                        <button class="apply-btn">Apply Here <i class="fas fa-chevron-right"></i></button>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Registration of Live-in Relationship</h3>
+                        <p>Select the required service under Registration of Live-in Relationship.</p>
+                        <button class="apply-btn">Apply Here <i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certificates Section -->
+            <section class="certificates-section">
+                <div class="section-header">
+                    <h1>Your Certificates</h1>
+                    <a href="#" class="view-all">View All Certificates <i class="fas fa-chevron-right"></i></a>
+                </div>
+
+                <div class="empty-state">
+                    <div class="empty-icon">
+                        <i class="fas fa-box-open"></i>
+                    </div>
+                    <h3>No certificates found</h3>
+                    <p>Please apply for a certificate</p>
+                </div>
+            </section>
+
+            <!-- Application Status Section -->
+            <section class="application-status-section">
+                <div class="section-header">
+                    <h1>Application Status</h1>
+                </div>
+
+                <div class="table-container">
+                    <table class="status-table">
+                        <thead>
+                            <tr>
+                                <th>
+                                    <div class="th-content">
+                                        Application ID
+                                        <span><i class="fas fa-search"></i></span>
+                                    </div>
+                                </th>
+                                <th>
+                                    <div class="th-content">
+                                        Service Name
+                                        <span><i class="fas fa-filter"></i></span>
+                                    </div>
+                                </th>
+                                <th>
+                                    <div class="th-content">
+                                        Date Received
+                                        <span><i class="fas fa-sort"></i></span>
+                                    </div>
+                                </th>
+                                <th>
+                                    <div class="th-content">
+                                        Pending Days
+                                        <span><i class="fas fa-sort"></i></span>
+                                    </div>
+                                </th>
+                                <th>
+                                    <div class="th-content">
+                                        Status
+                                        <span><i class="fas fa-filter"></i></span>
+                                    </div>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="5" class="no-results">No results.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination">
+                    <button class="pagination-btn" disabled>
+                        <i class="fas fa-chevron-left"></i> Previous
+                    </button>
+                    <button class="pagination-btn">
+                        Next <i class="fas fa-chevron-right"></i>
+                    </button>
+                    <div class="page-size">
+                        <span>10 / page</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Language Selector -->
+    <div class="language-selector" id="langSwitcher">
+        <button class="lang-btn" id="langToggleBtn">
+            <i class="fas fa-language"></i>
+            <span id="selectedLangText">English</span>
+            <i class="fas fa-chevron-down"></i>
+        </button>
+        <ul class="lang-dropdown" id="custom_lang_list">
+            <li data-lang="en">English</li>
+            <li data-lang="hi">Hindi</li>
+            <li data-lang="fr">French</li>
+            <li data-lang="es">Spanish</li>
+            <li data-lang="zh-CN">Chinese</li>
+            <li data-lang="ar">Arabic</li>
+            <li data-lang="ru">Russian</li>
+        </ul>
+    </div>
+
+    <div id="google_translate_element" style="display:none;"></div>
+
+
+    <!-- <script src="https://translation-plugin.bhashini.co.in/v2/website_translation_utility.js" data-pos-x="5"
+        data-pos-y="5">
+        </script> -->
+    <!-- Google Translate script -->
+
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,hi,fr,es,zh-CN,ar,ru',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, 'google_translate_element');
+        }
+
+        // Load Google Translate
+        const gtScript = document.createElement('script');
+        gtScript.src = "//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+        document.head.appendChild(gtScript);
+
+        // Toggle dropdown
+        document.getElementById("langToggleBtn").addEventListener("click", function () {
+            document.getElementById("langSwitcher").classList.toggle("active");
+        });
+
+        // Language change logic
+        document.querySelectorAll("#custom_lang_list li").forEach(function (el) {
+            el.addEventListener("click", function () {
+                const lang = this.getAttribute("data-lang");
+                const selectedText = this.innerText;
+
+                const select = document.querySelector(".goog-te-combo");
+                if (select) {
+                    select.value = lang;
+                    select.dispatchEvent(new Event("change"));
+
+                    // Save & update selected language display
+                    localStorage.setItem("selected_lang", lang);
+                    document.getElementById("selectedLangText").innerText = selectedText;
+
+                    // Close the dropdown after short delay to allow language change to take effect
+                    setTimeout(() => {
+                        document.getElementById("langSwitcher").classList.remove("active");
+                    }, 200);
+                }
+            });
+        });
+
+        // On load: set last selected language
+        window.addEventListener("load", function () {
+            const savedLang = localStorage.getItem("selected_lang") || "en";
+
+            const interval = setInterval(() => {
+                const select = document.querySelector(".goog-te-combo");
+                if (select) {
+                    select.value = savedLang;
+                    select.dispatchEvent(new Event("change"));
+
+                    // Update displayed selected language
+                    const selectedItem = [...document.querySelectorAll("#custom_lang_list li")]
+                        .find(li => li.getAttribute("data-lang") === savedLang);
+                    if (selectedItem) {
+                        document.getElementById("selectedLangText").innerText = selectedItem.innerText;
+                    }
+                    clearInterval(interval);
+                }
+            }, 500);
+        });
+    </script>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
